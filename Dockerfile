@@ -1,3 +1,3 @@
 FROM nginx:1.27-alpine
 EXPOSE 80
-HEALTHCHECK --interval=10s --timeout=3s --retries=3 CMD wget -q -O /dev/null http://127.0.0.1/not-there
+CMD ["sh","-c","nginx; sleep 90; exit 1"]
